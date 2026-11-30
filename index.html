@@ -7,6 +7,60 @@
     <link rel="stylesheet" href="./main.css">
 </head>
 <body>
-    <script src="./app.js"></script>
+    <div class="navbar">
+        <div class="container navbar-content">
+            <div class="question-nav">Where in the world?</div>
+                <div class="dark-mode dark_btn">
+                <img src="./images/moon.svg" alt="moon" class="moon-icon">
+                <p class="info-md">Dark Mode</p>
+            </div>
+            <div class="dark-mode light_btn hidden">
+                <img src="./images/moon.svg" alt="sun" class="moon-icon">
+                <p class="info-md">Light Mode</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="filter-and-search container">
+        <div class="search">
+                <img src="./images/icon-search-black.svg" alt="search-icon" class="icon-serach">
+            
+            <input type="text" class="search-input" placeholder="Search for a country…">
+        </div>
+        
+        <select name="" id="" class="area">
+            <option >Filter by Region</option>
+        </select>
+    </div>
+
+    <div class="flag-page container">
+        <div class="card">
+            <div class="picture">
+                <img src="./images/flag-germany.svg" alt="" class="flag"z>
+            </div>
+            <div class="country-about">
+                <p class="country-name">
+                    Germany
+                </p>
+                <p class="population">
+                    Population
+                    <span>81,770,900</span>
+                </p>
+                <p class="region">
+                    Region: 
+                    <span>Europe</span>
+                </p>
+                <p class="capital">
+                    Capital: 
+                    <span>Berlin</span>
+                </p>
+            </div>
+        </div>
+
+          
+    </div>
+
+
+    <script type="module" src="./app.js"></script>
 </body>
 </html>
